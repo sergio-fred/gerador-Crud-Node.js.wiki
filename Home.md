@@ -1,4 +1,5 @@
 Welcome to the gerador-Crud-Node.js wiki!
+
 (Trata-se de um software em fase de teste, quaisquer anomalias funcionais favor relatar.)
 
 Gerador de CRUD - Node.js, Express, MySQL 5.0+
@@ -27,9 +28,10 @@ d) EXECUTAR O CRUD GERADO:
 Você precisará ter o Node.js versão 10+ instalado. Ver em https://nodejs.org/pt-br/
 Instale o Node.js.
 Descompacte o arquivo gerado numa pasta com o nome do projeto.
-Abra o console de comando do sistema operacional (no Windons 10, win+R, digite 'CMD').
+Abra o console de comando do sistema operacional (no Win 10, win+R, digite 'CMD').
 Abra a pasta do projeto e execute o servidor Node.js com: ' <node "Nome do projeto"> '
 Abra o App gerado no navegador, via endereço http://localhost:3000
+
 e) REQUISITOS DE TECNOLOGIA
 Desenvolvimento: Delphi10, MySQL. 
 Gera CRUD para:
